@@ -1,0 +1,26 @@
+{
+  "name": "YUNYUN 焼小籠包 製造日報",
+  "short_name": "焼小籠包日報",
+  "description": "YUNYUN 焼小籠包製造日報 iPad縦画面専用HUD Webアプリ（Googleスプレッドシート連携）",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
